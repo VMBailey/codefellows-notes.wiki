@@ -1,0 +1,17 @@
+CompTIA Troubleshooting Methodology
+- Step 1: Identify the problem
+	- gather information
+	- duplicate the problem, if possible
+	- question users. Ask other people using the troubled application
+- Step 2: Research knowledge base or internet, if applicable
+- Step 3: Establish a theory of probable cause
+	- question the obvious (wrong password, plugged in, internet out, etc.)
+	- consider multiple approaches
+	- divide and conquer
+- Step Four: Test the theory to determine the cause
+	- Once the theory is confirmed, determine the next steps to resolve the cause
+	- If the theory is not confirmed, establish a new theory or escalate
+- Step Five: Establish a plan of action, resolve the problem, and verify system functionality
+	- Implement the solution or escalate as necessary
+	- verify full system functionality and implement preventive measures
+- Step Six: Document findings/lessons learned, actions, and outcomes
